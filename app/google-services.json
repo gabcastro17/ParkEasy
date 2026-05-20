@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "939147123368",
+    "project_id": "parkeasy-37ebd",
+    "storage_bucket": "parkeasy-37ebd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:939147123368:android:11cbf84d6c9b669d7b009d",
+        "android_client_info": {
+          "package_name": "com.gabrielacastro.easypark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRbMGysFh0TUHBLQeiy6wypXLyxh8ag2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
